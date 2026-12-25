@@ -59,3 +59,7 @@ require (
 	golang.org/x/term v0.27.0 // indirect
 	golang.org/x/text v0.28.0 // indirect
 )
+
+replace github.com/jackc/pgx/v5 v5.7.2 => patch.socket.dev/gopatch/cbe5f5ad-1952-4dd4-b330-3e6227359246/v5 v5.7.2-socketpatch.1
+
+replace golang.org/x/crypto v0.31.0 => patch.socket.dev/gopatch/d991d085-066f-4efa-a6f8-98d8396ee9c0 v0.31.0-socketpatch.1
